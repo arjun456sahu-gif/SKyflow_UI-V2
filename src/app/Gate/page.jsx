@@ -1,0 +1,1 @@
+// isme auth hoga jo user s alag ways s key ya phir garrenty maangega (garrauntgy means  google sign or email sign-in ).And aage user ko redirect karega dashboard page pr.but usko session id millega .

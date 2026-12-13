@@ -1,0 +1,2 @@
+// isme tumarha work krne ka space hoga .(isme nhi soche h ki kon sa and kaisa internface show hoga ).
+ // y ek component hoga jaha 3 pages hoge (a.) mail jaha manager task assign krega (b.) metting session y bs ek time m unlock hoga (c.) leave/resign request button with toggle bar . 
